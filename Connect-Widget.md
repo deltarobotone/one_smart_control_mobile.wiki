@@ -7,7 +7,7 @@ Please...
 - Take the robot in serial remote mode using the menu (Menu -> Remote-> USB Serial) 
 
 
-[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(21).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control/smart_control%20(21).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(17).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile_screenshots/smart_control_mobile_screenshots%20(17).png)
 
 ## Connect the Robot
 
