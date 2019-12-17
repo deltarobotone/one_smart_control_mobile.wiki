@@ -2,12 +2,12 @@
 
 Please...
 - Power your robot with the power supply (5V 4A).
-- Connect Delta Robot One to your device like a pc or notebook using an USB cable. 
+- Add the optional bluetooth low enegry module HM-10 to your robot
 - Take the USB Mode switch to control mode (Ctrl). It can be found on the right side of the display on the circuit board.
-- Take the robot in serial remote mode using the menu (Menu -> Remote-> USB Serial) 
+- Take the robot in bluetooth remote mode using the menu (Menu -> Remote-> USB Bluetooth) 
 
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(17).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile_screenshots/smart_control_mobile_screenshots%20(17).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(17).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile_screenshots/smart_control_mobile_screenshots%20(17).png)
 
 ## Connect the Robot
 
