@@ -4,9 +4,14 @@ One Smart Control provides widgets to control a connected Delta-Robot One. For t
 
 **Attention: If a robot is connected and you use this sliders the command runs dirctly and the robot does a movement!**
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(18).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(18).png)
+
 
 The light widget provides basic function for light control like different colours and intensity adjustment. Other functions like fading or blinking are planned for next releases. Also this widget has an implemented "to chart" button. 
+
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(18).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(18).png)
+
+The mobile version of One Smart Control includes the time widget on the second control page. With this widget you are able to add a waiting time to your flowchart. Adjust the time with a slider and add the command to the flowchart with the "to chart" button on the right. On this line the robot have to wait in your flowchart before executing the next command.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(19).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(19).png)
 
