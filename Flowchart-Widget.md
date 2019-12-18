@@ -2,7 +2,7 @@
 
 With this tool named flowchart you can write your own robot programs save and reload it. The main widget is a listview of all your added commands. On the buttom of this listview are the buttons with all the functions this tool provides. The functions are discribed later on this page. 
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(13).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(13).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(13).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(13).png)
 
 ## Add Commands
 
@@ -35,8 +35,8 @@ To save your flowchart take the "save" button. A save dialog windows appears and
 
 This image shows a flowchart filled with robot commands. Because of the length of some line the listview provides an slider to show the full length by shifting the view. If there are some more commands added it appears a second slider vor vertical usage.
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(14).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(14).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(14).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(14).png)
 
 If an program is started all buttons are disabled. The "stop" button replaces the "play" button. On the fowchart itself the  command is marked wich is currently used to control the robot.
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(15).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(15).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(15).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(15).png)
