@@ -7,7 +7,7 @@ Please...
 - Take the robot in bluetooth remote mode using the menu (Menu -> Remote-> USB Bluetooth) 
 
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(17).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(17).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(17).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(17).png)
 
 ## Connect the Robot
 
