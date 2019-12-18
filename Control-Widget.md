@@ -6,7 +6,7 @@ One Smart Control provides widgets to control a connected Delta-Robot One. For t
 
 The widget for robot movement is on the first page. The X-/Y- and Z-Axis of the robot TCP are controlled by three sliders on the widget. The fourth slider is for speed control. On the top right side a "to chart" button is implemented to send the actual configuration as a command to the flowchart.
 
-**Attention: If a robot is connected and you use this sliders the command runs dirctly and the robot does a movement!**
+**Attention: If a robot is connected and you use this sliders the command runs directly and the robot does a movement!**
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(7).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(7).png)
 
