@@ -8,15 +8,15 @@ The widget for robot movement is on the first page. The X-/Y- and Z-Axis of the 
 
 **Attention: If a robot is connected and you use this sliders the command runs dirctly and the robot does a movement!**
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(7).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(7).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(7).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(7).png)
 
 On the top of the widget is an information line. This line displays messages if you add some commands to the flowchart. 
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(8).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(8).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(8).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(8).png)
 
 If there are some errors like leaving the workingspace of the robot a error message appears on this information line. A special feature of the mobile version is the coloured border after leaving the workingspace. Because of the missing workingspace widget this border gives you a feedback on this page.
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(9).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(9).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(9).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(9).png)
 
 ### Light
 
