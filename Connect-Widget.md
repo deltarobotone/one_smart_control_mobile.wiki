@@ -7,32 +7,32 @@ Please...
 - Take the robot in bluetooth remote mode using the menu (Menu -> Remote-> USB Bluetooth) 
 
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(17).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile_screenshots/smart_control_mobile_screenshots%20(17).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(17).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(17).png)
 
 ## Connect the Robot
 
 Initial state of connect widget. It's only possible to scan for bluetooth low energy devices. Please press the scan/refresh button.
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(1).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile_screenshots/smart_control_mobile_screenshots%20(1).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(1).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(1).png)
 
 The software scans the area around your device for BLE signals. It takes around 10 seconds to check the area. A progressbar shows the state of the scan.
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(2).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile_screenshots/smart_control_mobile_screenshots%20(2).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(2).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(2).png)
 
 All availible bluetoooth moduls are listed in the listview on the middle after a scan.
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(3).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile_screenshots/smart_control_mobile_screenshots%20(3).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(3).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(3).png)
 
 Select the module of your robot. The robot only connects after a successful handshake. Please press the connect button.
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(4).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile_screenshots/smart_control_mobile_screenshots%20(4).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(4).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(4).png)
 
 The robot and your device are doing a handsake. The ID of the robot will be checked. It takes around one second.
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(5).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile_screenshots/smart_control_mobile_screenshots%20(5).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(5).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(5).png)
 
 If the handshake is successfully done the robot is connected to the control software. Now you are able to control the robot and create some flowcharts.
 
 **Attention: Every command runs directly after connecting the robot!**
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(6).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile_screenshots/smart_control_mobile_screenshots%20(6).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(6).png" width="250">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(6).png)
