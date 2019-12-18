@@ -8,20 +8,30 @@ The widget for robot movement is on the first page. The X-/Y- and Z-Axis of the 
 
 **Attention: If a robot is connected and you use this sliders the command runs dirctly and the robot does a movement!**
 
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(7).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(7).png)
+
+On the top of the widget is an information line. This line displays messages if you add some commands to the flowchart. 
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(8).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(8).png)
+
+If there are some errors like leaving the workingspace of the robot a error message appears on this information line if you want to add this position. A special feature of the mobile version is the coloured border after leaving the workingspace. Because of the missing workingspace widget this border gives you a feedback on this page.
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(9).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(9).png)
+
 ### Light
 
 The light widget provides basic function for light control like different colours and intensity adjustment. Other functions like fading or blinking are planned for next releases. Also this widget has an implemented "to chart" button. 
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(18).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(18).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(18).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(18).png)
 
 ### Time
 
 The mobile version of One Smart Control includes the time widget on the second control page. With this widget you are able to add a waiting time to your flowchart. Adjust the time with a slider and add the command to the flowchart with the "to chart" button on the right. On this line the robot have to wait in your flowchart before executing the next command.
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(19).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(19).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(19).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(19).png)
 
 ### Gripper
 
 With the third widget it is possible to control the gripper. The two main functions of a magnet gripper (open and close) are availible. The setup of all the control widgets are displayed directly in the workingspace widget.
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(20).png" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(20).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/smart_control_mobile/smart_control_mobile%20(20).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/smart_control_mobile/smart_control_mobile%20(20).png)
